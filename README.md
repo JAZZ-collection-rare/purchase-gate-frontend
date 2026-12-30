@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Payment Flutter Client
 
 A simple Android Flutter client for the local Node.js payment test API.
@@ -22,3 +23,7 @@ The app has a server health-check button and a test-payment button.
 5. Download `payment-client-apk` from **Artifacts**. It contains `app-release.apk`.
 
 This is a test client only. It does not process real bank payments.
+=======
+# purchase-gate-frontend
+purchase-gate-frontend with flutter
+>>>>>>> a2179c5e2054a33576770fd6dcb46ec7af0a9e9a
